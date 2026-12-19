@@ -362,7 +362,7 @@ var DAY=86400000;
 var KEY='checkride-study-v1',SNAPKEY='checkride-study-snap',UNDOKEY='checkride-study-before-restore',VER=3;
 
 /* ---------- storage ---------- */
-var FLIGHT_RE=/pilot|flight|flying|aviation|checkride|aircraft|taefc/i;
+var FLIGHT_RE=/pilot|flight|flying|aviation|checkride|aircraft|taefc|instrument rating/i;
 function defaults(){return{v:VER,subjects:{},decks:{},progress:{},notes:{},overrides:{},flags:{},settings:{newPerDay:20,autoDownload:false,staleDays:180,mix:'mixed',theme:'auto',wxStations:'KICT,KMCI,KSTL,KDEN,KORD,KATL,KSEA,KPHX,KBOS,KMIA'},daily:{date:'',newCount:0},history:{},cheat:{},mocks:[],gmiss:{},dc:{date:'',streak:0,best:0,right:0,n:0},wx:null,lastBackup:0,lastAuto:0,currentSubject:'',sel:{},sets:{}};}
 function migrate(s){
   var base=defaults();for(var k in s)base[k]=s[k];
